@@ -1,5 +1,6 @@
 # models.py
-
+from your_api import yourapikey
+from openai import OpenAI
 def load_robopoint_model(model_path=None):
     # Robopoint-specific imports
     from robopoint.constants import IMAGE_TOKEN_INDEX, DEFAULT_IMAGE_TOKEN, DEFAULT_IM_START_TOKEN, DEFAULT_IM_END_TOKEN
@@ -303,7 +304,7 @@ def send_question_to_openai(question, image_base64):
 
     client = OpenAI(
     base_url = "http://35.220.164.252:3888/v1/",
-    api_key = "sk-3fHP5EI7lXxX0GGYpdAurdqjqYLqJ9Sn48PtO3QVHgdtkOP3"
+    api_key = yourapikey
 )
     response = client.responses.create(
         model="gpt-4o",
